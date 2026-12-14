@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#153d47"><meta name="description" content="Provisional family pension updation and arrears estimator for covered Indian bank family pensioners.">
 <title>Bank Family Pension Updation &amp; Arrears Calculator (Beta Version)</title>
-<!-- FAMILY RELEASE 1.0-beta4.2; compatible base: FAMILY RELEASE 1.0-beta3.1 -->
+<!-- FAMILY RELEASE 1.0-beta4.2.1; compatible base: FAMILY RELEASE 1.0-beta3.1 -->
 <link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon-192.png"><link rel="apple-touch-icon" href="./icon-192.png">
 <style>
 :root{color-scheme:light;--bg:#f1f5f4;--paper:#fff;--ink:#152e35;--muted:#586d73;--line:#d6e2df;--teal:#165a56;--deep:#153d47;--green:#18714e;--light:#e8f6ec;--orange:#b66c15;--yellow:#fff9e7;--red:#a22828;--shadow:0 3px 14px #183c4520}*{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.5;margin:0;background:var(--bg);color:var(--ink)}button,input,select{font:inherit}button,summary,select{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #e99a40;outline-offset:3px}a{color:var(--teal)}[hidden]{display:none!important}.wrap{max-width:1040px;margin:auto;padding:0 18px 24px}.brand{display:flex;align-items:center;gap:13px;padding:13px 0}.formGroup{border-top:1px solid var(--line);margin:16px 0;padding-top:10px}.formGroup h3{font-size:19px;font-weight:750;color:var(--deep);margin:4px 0 12px}.optional{font-weight:500;font-size:13px;color:var(--muted)}.normalNote{margin-top:13px}.datePreview .subtle{font-weight:700;min-height:48px}.brand img{width:62px;height:62px;object-fit:contain}.brand strong{display:block;font-size:19px;color:var(--deep)}.brand small{color:var(--muted);font-size:13px}.hero{background:var(--deep);color:#fff;padding:24px 0 28px;margin-bottom:22px}.hero .wrap{padding-bottom:0}.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:#c6eee3;font-weight:700}.hero h1{font-size:clamp(25px,4vw,38px);line-height:1.18;max-width:810px;margin:8px 0}.hero p{margin:8px 0 0;color:#deeeeb}.hero .top{display:flex;align-items:flex-start;gap:12px;justify-content:space-between}.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:18px;box-shadow:var(--shadow)}.notice{background:#fff8e7;border-color:#e7c999;box-shadow:none}.notice h2{color:#825019}.notice p{margin:8px 0}.note{font-size:14px;color:var(--muted);margin:8px 0}.notice .note{color:#755e40}h2,h3{line-height:1.25;margin:0 0 11px}h2{font-size:22px}h3{font-size:17px;margin:14px 0 8px}.sectionHead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.field{display:flex;flex-direction:column;gap:6px}.field label{font-weight:700;color:var(--ink)}.field small{font-size:13px;color:var(--muted)}input,select{width:100%;min-width:0;min-height:48px;border:1px solid #aebfbb;border-radius:10px;padding:8px 11px;background:var(--yellow);color:var(--ink)}input[type=date]{appearance:auto}fieldset{border:1px solid var(--line);border-radius:13px;padding:15px;margin:17px 0;min-width:0}legend{font-weight:750;padding:0 6px;color:var(--deep)}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.btn{border:0;border-radius:11px;padding:12px 17px;min-height:48px;background:var(--teal);color:#fff;font-weight:700;line-height:1.2}.btn:hover{filter:brightness(.95)}.btn.secondary{background:#e9f0ee;color:var(--deep);border:1px solid #c9dad6}.btn.outline{background:transparent;color:#fff;border:1px solid #a8d0c8;min-width:96px;white-space:nowrap}.btn.primary{flex:1;min-width:240px}.error{border:1px solid #dfb5b5;background:#fff0f0;color:#8a2525;border-radius:10px;padding:12px;margin:12px 0;font-weight:600}.subtle{border-radius:10px;background:#edf5f3;padding:11px;color:var(--deep);font-size:14px}.kpis{display:grid;grid-template-columns:1fr 1fr;gap:12px}.kpi{background:#f1f7f6;border:1px solid var(--line);padding:15px;border-radius:14px;min-width:0}.kpi strong{font-size:clamp(20px,4vw,28px);line-height:1.15;display:block;overflow-wrap:anywhere;margin:10px 0 5px;font-variant-numeric:tabular-nums}.kpi span{font-size:13px;color:var(--muted)}.kpi.heroKpi{grid-column:1/-1;background:#e3f3e9;border-color:#95c5a6;color:#145c3c}.heroKpi strong{font-size:clamp(33px,7vw,48px)}.kpi.negative{background:#fdeeee;border-color:#ddaaaa;color:#8a2525}.netrow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}.revised{background:var(--light);color:var(--green)}.tableScroll{overflow-x:auto;border:1px solid var(--line);border-radius:11px;margin:10px 0;max-width:100%}table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}thead th{background:#eaf1ef;color:var(--deep);font-weight:750}tbody tr:nth-child(even){background:#f9fbfa}tfoot th,tfoot td,.total{background:#e7f2ea;font-weight:800;color:#145c3c}table.wide{min-width:1080px;white-space:nowrap}.novTable th:first-child{width:45%}.novTable th,.novTable td{font-size:15px}.increase{display:flex;gap:12px;flex-wrap:wrap;padding:12px 0;color:var(--green);font-weight:750}details{border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:12px}summary{font-weight:750;color:var(--deep);padding:3px 0}details[open] summary{margin-bottom:10px}.warningList{padding-left:20px;font-size:14px;color:var(--muted)}.warningList li{margin:8px 0}.metadata{color:var(--muted);margin:0 0 12px}.pill{display:inline-block;border-radius:30px;background:#e8f0ed;color:#22564e;padding:4px 10px;font-size:13px;font-weight:700;margin:0 5px 5px 0}.footer{text-align:center;color:var(--muted);font-size:13px;margin:28px auto}.footer img{display:block;width:135px;max-width:75%;height:auto;margin:9px auto}.footer a{overflow-wrap:anywhere}.sr-only{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.toast{font-size:14px;color:var(--deep);margin-top:8px}.sourceList{padding-left:20px;font-size:14px}.sourceList li{margin:8px 0}.reportIntro{margin:0 0 10px}.version{font-size:12px;margin-top:14px}.sticky{background:var(--paper)}
@@ -9,7 +9,7 @@
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#09191c;--paper:#112628;--ink:#e2f1ef;--muted:#b0c8c5;--line:#345253;--teal:#246e66;--deep:#c7ede6;--green:#9ee1b7;--light:#153e2e;--yellow:#29392f;--shadow:none}.hero{background:#153d47}.notice{background:#332b1a;border-color:#6b5833}.notice h2{color:#f6c272}.notice .note{color:#dfcda8}.btn.secondary,.subtle,.kpi,.pill,thead th{background:#1a3738;color:#d8efea;border-color:#45605b}.kpi.heroKpi,tfoot th,tfoot td,.total{background:#173b2d;color:#a1e4bb;border-color:#417753}.kpi.negative,.error{background:#402323;color:#ffb4b4;border-color:#864d4d}tbody tr:nth-child(even){background:#1a2f30}a{color:#a1e0d3}input,select{border-color:#57716a}.revised{background:#173b2d}.hero h1{color:#fff}}
 @media print{@page{size:A4 landscape;margin:10mm}body{background:#fff;color:#000;font-size:10pt}.wrap{max-width:none;padding:0}.hero{background:#fff!important;color:#000!important;padding:0}.hero p,.eyebrow{color:#222}.brand img{height:38px;width:38px}.brand{padding:0}.hero h1{font-size:19pt}.notice{padding:7px;background:#fff!important;color:#000!important;font-size:9pt}.card{box-shadow:none;border:0;padding:7px;margin:0 0 10px;background:#fff!important;color:#000!important}.noPrint,#entry,#corrections,.actions,.btn,.toast{display:none!important}.kpi,.kpi.heroKpi,.revised,.total,tfoot th,tfoot td,thead th{background:#fff!important;color:#000!important}.kpi strong{font-size:19pt}.heroKpi strong{font-size:23pt}.tableScroll{overflow:visible;border:0}.wide{min-width:0!important;white-space:normal!important}table,th,td{font-size:7.5pt!important;padding:4px!important}thead{display:table-header-group}tfoot{display:table-row-group}tr{break-inside:avoid}details{border:0;padding:0}summary{font-size:12pt;color:#000}.warningList,.note,.metadata,.pill,.footer{color:#222}.novTable th,.novTable td{font-size:10pt!important}a{color:#000;text-decoration:none}.footer img{width:85px}.footer{margin:5px}.netrow,.kpis{break-inside:avoid}}
  .basisChoice{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);padding:12px;border-radius:10px;margin:8px 0;cursor:pointer}.basisChoice input{width:21px;min-height:21px;height:21px;flex:0 0 21px;margin:3px 0 0;accent-color:var(--teal)}.basisChoice small{display:block;font-size:13px;color:var(--muted);font-weight:400;margin-top:5px}.basisChoice:has(input:checked){border:2px solid var(--teal);background:var(--light);padding:11px}.estimateHint{font-size:14px;color:var(--teal);font-weight:700;display:block}.periodTable{min-width:710px;white-space:nowrap}.periodTable td:first-child,.periodTable th:first-child{white-space:normal}.periodTable .status{font-size:12px;color:var(--muted)}.basisTag{font-weight:700;color:var(--deep)}@media print{.periodTable{min-width:0!important;white-space:normal!important}.basisTag{color:#111!important}}
-/* Beta 4.2: presentation and accessible help only. */
+/* Beta 4.2.1: presentation and accessible help only. */
 .fieldLabel{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
 .fieldLabel label{flex:1;min-width:0}
 .helpBtn{flex:0 0 44px;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--paper);color:var(--teal);font-size:20px;font-weight:800;line-height:1;display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;box-shadow:none;padding:0}
@@ -47,7 +47,7 @@ body.disclaimerLocked #appShell{pointer-events:none;user-select:none}
 @media print{.dialogBox,.helpBtn,.textBtn,.screenDisclaimer{display:none!important}.printDisclaimer{display:block!important;color:#000!important}.printDisclaimer p{margin:3px 0}.compactNotice{padding:7px!important}.compactNotice h2{color:#000!important}.error.inlineMapped{display:none!important}}
 </style></head><body class="disclaimerLocked"><div id="appShell" inert aria-hidden="true">
 <div class="wrap"><header class="brand"><a href="https://www.gyaangoshthi.com/" target="_blank" rel="noopener"><img src="./gyaan-logo.png" alt="Gyaan Goshthi"></a><div><strong>Gyaan Goshthi</strong><small>Curiosity to Clarity · A public service initiative</small></div></header></div>
-<div class="hero"><div class="wrap"><div class="top"><div><div class="eyebrow">Family pensioners · Version 1 · Beta 4.2</div><h1>Bank Family Pension<br>Updation &amp; Arrears Calculator</h1><p>1 March 2019 – 30 November 2026</p></div><button class="btn outline noPrint" id="install" hidden>Install app</button></div><p id="offlineStatus" class="note noPrint" aria-live="polite"></p></div></div>
+<div class="hero"><div class="wrap"><div class="top"><div><div class="eyebrow">Family pensioners · Version 1 · Beta 4.2.1</div><h1>Bank Family Pension<br>Updation &amp; Arrears Calculator</h1><p>1 March 2019 – 30 November 2026</p></div><button class="btn outline noPrint" id="install" hidden>Install app</button></div><p id="offlineStatus" class="note noPrint" aria-live="polite"></p></div></div>
 <main class="wrap">
 <section class="card notice compactNotice" aria-labelledby="noticeTitle"><h2 id="noticeTitle">Disclaimer · Beta Version</h2>
 <div class="screenDisclaimer"><p><strong>Provisional estimates for information only.</strong> Proposed updation and arrears are not officially confirmed. Standard commercial-bank family pension schemes only.</p><button type="button" class="textBtn noPrint" id="readDisclaimer">Read full disclaimer</button></div>
@@ -115,9 +115,9 @@ body.disclaimerLocked #appShell{pointer-events:none;user-select:none}
 <section class="card"><h2>Calculation basis and remarks</h2><div id="basis"></div><ul class="warningList" id="warnings"></ul></section>
 </div>
 <section class="card"><details><summary>Reference documents and assumptions</summary><ul class="sourceList"><li><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=1748926&amp;lang=2&amp;reg=48" target="_blank" rel="noopener">Ministry of Finance / PIB, 25 August 2021</a> — uniform 30% ordinary family pension.</li><li><a href="https://financialservices.gov.in/beta/sites/default/files/2022-10/Bank%20of%20Baroda%28Employees_%29%20Pension%20Regulation%2C%201995.pdf" target="_blank" rel="noopener">Bank of Baroda Pension Regulations, 1995 — Regulation 39 and Appendix III</a>.</li><li><a href="https://aibea.in/family-pension-clarification-from-iba-no-change-in-minimum-family-pension/" target="_blank" rel="noopener">IBA clarification (AIBEA), 30 June 2022</a> — earlier minimum continues.</li><li><a href="https://egazette.gov.in/WriteReadData/2023/247887.pdf" target="_blank" rel="noopener">Gazette amendment for 2012 cohort</a>; <a href="https://sbipacc.org/admin/images/circulars/202_1717405501-Revision_of_Staff_Family_Pension_wef_01_04_2021_dt_03_11_2021-1.pdf" target="_blank" rel="noopener">2021 circular comparing ordinary rates and date of change</a> (cross-check only, SBI special scheme not automatically covered).</li><li>IBA circular HR&amp;IR/2024-25/XIIBPS/G2/1506, 14 October 2024 — 12th BPS ordinary family pension minima (₹5,075 / ₹6,240 / ₹8,105 according to pay band).</li><li><a href="https://egazette.gov.in/WriteReadData/2023/249959.pdf" target="_blank" rel="noopener">RBI Pension (Amendment) Regulations, 2023</a> — confirms RBI 30% family pension from March 2019.</li><li><a href="https://airiefvision.wordpress.com/2023/12/16/information-desk-rbi-on-revision-of-family-pension/" target="_blank" rel="noopener">RBI family pension circular of 11 December 2023 (reproduced by AIRIEF)</a> — RBI-specific recalculation and factors. <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217553&amp;lang=1&amp;reg=1" target="_blank" rel="noopener">Ministry of Finance, January 2026</a> — 1.43 revision from November 2022. The commercial-bank model does not copy RBI-specific minimum or implementation timing.</li><li><a href="https://www.unionbankofindia.co.in/pdf/12th-Bipartite-Settlement-AIBEA.pdf" target="_blank" rel="noopener">12th BPS, 8 March 2024</a> — DR and ex-gratia.</li><li><a href="https://borrss.org/media/pdfs/DFS-02-24-17-Jan-24_Merged-2.pdf" target="_blank" rel="noopener">IBA DR neutralisation circular, 16 October 2023</a>.</li><li><a href="https://www.unionbankofindia.bank.in/pdf/sc-102750-2026-dearness-relief-payable-to-pensioners-for-the-period-august-2026-to-january-2027.pdf" target="_blank" rel="noopener">Union Bank staff circular, 4 August 2026 (IBA DR annexure)</a> — current cohort rates.</li><li>Illustrative multipliers and DR table inherited from the Gyaan Goshthi regular-pension Beta 5 model. Supreme Court judgment supplied for reference (CA 7993/2023, 11 December 2026, paras 43–46); family extension and mechanics await explicit implementation guidance.</li></ul></details><p class="note">Calculations stay on your device. The app does not send or permanently save pension inputs. Open online once; install using your browser’s Add to Home Screen or Install option.</p></section>
-<footer class="footer">Designed and Developed by<br><strong>Ajay Jani, Ex. Executive BoB, for Benisson Softech</strong><img src="./benisson-logo.png" alt="Benisson Softech — Serving the Solutions"><a href="mailto:benissonsoftech@gmail.com">benissonsoftech@gmail.com</a><p class="version">Family Pension · Version 1 Beta 4.2 · <a href="https://www.gyaangoshthi.com/">www.gyaangoshthi.com</a></p></footer>
+<footer class="footer">Designed and Developed by<br><strong>Ajay Jani, Ex. Executive BoB, for Benisson Softech</strong><img src="./benisson-logo.png" alt="Benisson Softech — Serving the Solutions"><a href="mailto:benissonsoftech@gmail.com">benissonsoftech@gmail.com</a><p class="version">Family Pension · Version 1 Beta 4.2.1 · <a href="https://www.gyaangoshthi.com/">www.gyaangoshthi.com</a></p></footer>
 </main></div>
-<dialog id="disclaimerDialog" class="dialogBox noPrint" role="dialog" aria-labelledby="disclaimerTitle" aria-modal="true" open>
+<dialog id="disclaimerDialog" class="dialogBox noPrint" role="dialog" aria-labelledby="disclaimerTitle" aria-modal="true" closedby="none" open>
  <div class="dialogHead"><h2 id="disclaimerTitle" tabindex="-1">Important disclaimer</h2></div>
  <div class="dialogBody"><p><strong>This is a Beta Version.</strong> Estimates are provisional, for information only, and based on an illustrative RBI-pattern model and available information.</p>
 <p>The 30% ordinary family pension from 1 April 2021 is an existing provision for covered schemes. Retrospective updation from March 2019, merger factors, higher (enhanced) pension revision and ex-gratia adjustment are <strong>not officially confirmed</strong>.</p>
@@ -414,13 +414,13 @@ window.addEventListener('online',()=>{$('offlineStatus').textContent='Online —
 toggle();updatePreview();
 </script>
 <script>
-/* Family Pension Beta 4.2 — independent, values-only XLSX report exporter. */
+/* Family Pension Beta 4.2.1 — independent, values-only XLSX report exporter. */
 (() => {
  'use strict';
  const button=document.getElementById('exportExcel'), status=document.getElementById('excelStatus');
  const MIME='application/vnd.openxmlformats-officedocument.spreadsheetml.sheet';
  const disclaimer='This is a Beta Version. Results are provisional estimates for information only, based on an illustrative RBI-pattern model and available information. The 30% ordinary family pension from 1 April 2021 is an existing provision for covered schemes. Retrospective updation from March 2019, merger factors, higher (enhanced) pension revision and ex-gratia adjustment are not officially confirmed. This is not a sanctioned payment or statement of entitlement. Only standard, full-time commercial-bank defined-benefit family pension awards under the 1995-type rules are covered. Special schemes (SBI-specific, RBI, RRB, NPS and part-time) require separate calculation. Verify with your bank.';
- const source='Gyaan Goshthi | Designed and developed by Ajay Jani, Ex. Executive BoB, for Benisson Softech | benissonsoftech@gmail.com | Family Pension Version 1 Beta 4.2';
+ const source='Gyaan Goshthi | Designed and developed by Ajay Jani, Ex. Executive BoB, for Benisson Softech | benissonsoftech@gmail.com | Family Pension Version 1 Beta 4.2.1';
  const amounts=['oldBP','oldABP','oldDR','oldEx','paid','newBP','newABP','newDR','newEx','payable','diff'];
  const amountLabels=['Existing BP','Existing AFP','Existing DR','Existing ex-gratia / relief','Total received','Revised BP','Revised AFP','Revised DR','Scenario ex-gratia / relief','Total receivable','Net difference'];
  const rowValues=(r,keys)=>keys.map(key=>r[key]);
@@ -578,12 +578,12 @@ toggle();updatePreview();
 
 </script>
 <script>
-/* Family Pension Beta 4.2 presentation controls. No pension data is stored. */
+/* Family Pension Beta 4.2.1 presentation controls. No pension data is stored. */
 (()=>{
  'use strict';
  const get=id=>document.getElementById(id);
  const shell=get('appShell'), disclaimer=get('disclaimerDialog'), help=get('helpDialog');
- const KEY='gyaan-family-pension-disclaimer-beta4.2';
+ const KEY='gyaan-family-pension-disclaimer-beta4.2.1';
  let accepted=false,lastFocus=null,openDialog=null,fallback=false;
  try{accepted=sessionStorage.getItem(KEY)==='1';}catch{}
  function freeze(on){
@@ -609,7 +609,7 @@ toggle();updatePreview();
  }
  get('understood').addEventListener('click',()=>{
   const first=!accepted;
-  accepted=true;try{sessionStorage.setItem(KEY,'1');}catch{}
+  accepted=true;disclaimer.setAttribute('closedby','closerequest');try{sessionStorage.setItem(KEY,'1');}catch{}
   document.body.classList.remove('disclaimerLocked');
   hide(disclaimer,!first);
   if(first)get('category').focus({preventScroll:true});
@@ -628,13 +628,30 @@ toggle();updatePreview();
  });
  get('closeHelp').addEventListener('click',()=>hide(help));
  help.addEventListener('cancel',event=>{event.preventDefault();hide(help);});
+ // A browser or device may dismiss a dialog without the cancel handler.
+ // Never leave the app locked with no acknowledgement button on screen.
+ function restoreMandatory(){
+  if(!accepted&&!disclaimer.open){
+   document.body.classList.add('disclaimerLocked');freeze(true);
+   show(disclaimer,get('disclaimerTitle'));
+  }
+ }
+ disclaimer.addEventListener('close',()=>{
+  if(!accepted)restoreMandatory();
+  else if(openDialog===disclaimer&&!disclaimer.open)hide(disclaimer);
+ });
+ help.addEventListener('close',()=>{if(openDialog===help&&!help.open)hide(help);});
+ if(typeof MutationObserver==='function')new MutationObserver(restoreMandatory).observe(disclaimer,{attributes:true,attributeFilter:['open']});
+ document.addEventListener('keydown',event=>{
+  if(!accepted&&event.key==='Escape'){event.preventDefault();event.stopPropagation();restoreMandatory();}
+ },true);
  // Fallback keyboard support for old browsers; native modal handles focus trapping normally.
  document.addEventListener('keydown',event=>{
   if(!openDialog||!fallback)return;
   if(event.key==='Escape'){event.preventDefault();if(openDialog!==disclaimer||accepted)hide(openDialog);}
   if(event.key==='Tab'){event.preventDefault();get(openDialog===disclaimer?'understood':'closeHelp').focus();}
  });
- if(accepted){disclaimer.removeAttribute('open');document.body.classList.remove('disclaimerLocked');freeze(false);}
+ if(accepted){disclaimer.setAttribute('closedby','closerequest');disclaimer.removeAttribute('open');document.body.classList.remove('disclaimerLocked');freeze(false);}
  else{freeze(true);show(disclaimer,get('disclaimerTitle'));}
 
  // Auxiliary inline validation. The engine still determines all validity and error messages.
