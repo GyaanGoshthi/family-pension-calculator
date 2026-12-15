@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "notices": [
+    {
+      "date": "2026-12-15",
+      "kind": "new",
+      "title": "Family Pension Calculator is available",
+      "message": "A separate calculator for dependants of deceased bank employees.",
+      "url": "https://family-pension.gyaangoshthi.com/",
+      "linkText": "Open Family Pension Calculator"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "update",
+      "title": "Beta 8 — easier to use",
+      "message": "Clearer instructions, easier correction of past payments, and multiplication factors in reports."
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "alert",
+      "title": "Important: estimates only",
+      "message": "Final pension and arrears depend on official bank implementation. Do not treat the figures as confirmed payments."
+    }
+  ]
+}
