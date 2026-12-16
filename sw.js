@@ -1,8 +1,8 @@
 /* Family pension only. Offline viewing of public shell; never cache verification status. */
-const CACHE='gyaan-family-pension-beta5-20261216';
+const CACHE='gyaan-family-pension-beta6-20261216';
 const ROOT=new URL('./',self.location.href);
 const url=p=>new URL(p,ROOT).href;
-const MARK='FAMILY RELEASE 1.0-beta5; ENGINE family-1.5-audited-estimate';
+const MARK='FAMILY RELEASE 1.0-beta6; ENGINE family-1.6-audited-estimate';
 const paths=['index.html','manifest.webmanifest','gyaan-logo.png','benisson-logo.png','icon-192.png','icon-512.png'];
 const assets=paths.map(url);
 self.addEventListener('install',event=>event.waitUntil((async()=>{
