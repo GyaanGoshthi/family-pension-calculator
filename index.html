@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#153d47"><meta name="description" content="Provisional family pension updation and arrears estimator for covered Indian bank family pensioners.">
 <title>Bank Family Pension Updation &amp; Arrears Calculator (Beta Version)</title>
-<!-- FAMILY RELEASE 1.0-beta6.1; ENGINE family-1.6.1-contact-update -->
+<!-- FAMILY RELEASE 1.0-beta6.2; ENGINE family-1.6.2-pdf-download -->
 <link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon-192.png"><link rel="apple-touch-icon" href="./icon-192.png">
 <style>
 :root{color-scheme:light;--bg:#f1f5f4;--paper:#fff;--ink:#152e35;--muted:#586d73;--line:#d6e2df;--teal:#165a56;--deep:#153d47;--green:#18714e;--light:#e8f6ec;--orange:#b66c15;--yellow:#fff9e7;--red:#a22828;--shadow:0 3px 14px #183c4520}*{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.5;margin:0;background:var(--bg);color:var(--ink)}button,input,select{font:inherit}button,summary,select{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #e99a40;outline-offset:3px}a{color:var(--teal)}[hidden]{display:none!important}.wrap{max-width:1040px;margin:auto;padding:0 18px 24px}.brand{display:flex;align-items:center;gap:13px;padding:13px 0}.formGroup{border-top:1px solid var(--line);margin:16px 0;padding-top:10px}.formGroup h3{font-size:19px;font-weight:750;color:var(--deep);margin:4px 0 12px}.optional{font-weight:500;font-size:13px;color:var(--muted)}.normalNote{margin-top:13px}.datePreview .subtle{font-weight:700;min-height:48px}.brand img{width:62px;height:62px;object-fit:contain}.brand strong{display:block;font-size:19px;color:var(--deep)}.brand small{color:var(--muted);font-size:13px}.hero{background:var(--deep);color:#fff;padding:24px 0 28px;margin-bottom:22px}.hero .wrap{padding-bottom:0}.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:#c6eee3;font-weight:700}.hero h1{font-size:clamp(25px,4vw,38px);line-height:1.18;max-width:810px;margin:8px 0}.hero p{margin:8px 0 0;color:#deeeeb}.hero .top{display:flex;align-items:flex-start;gap:12px;justify-content:space-between}.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:18px;box-shadow:var(--shadow)}.notice{background:#fff8e7;border-color:#e7c999;box-shadow:none}.notice h2{color:#825019}.notice p{margin:8px 0}.note{font-size:14px;color:var(--muted);margin:8px 0}.notice .note{color:#755e40}h2,h3{line-height:1.25;margin:0 0 11px}h2{font-size:22px}h3{font-size:17px;margin:14px 0 8px}.sectionHead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.field{display:flex;flex-direction:column;gap:6px}.field label{font-weight:700;color:var(--ink)}.field small{font-size:13px;color:var(--muted)}input,select{width:100%;min-width:0;min-height:48px;border:1px solid #aebfbb;border-radius:10px;padding:8px 11px;background:var(--yellow);color:var(--ink)}input[type=date]{appearance:auto}fieldset{border:1px solid var(--line);border-radius:13px;padding:15px;margin:17px 0;min-width:0}legend{font-weight:750;padding:0 6px;color:var(--deep)}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.btn{border:0;border-radius:11px;padding:12px 17px;min-height:48px;background:var(--teal);color:#fff;font-weight:700;line-height:1.2}.btn:hover{filter:brightness(.95)}.btn.secondary{background:#e9f0ee;color:var(--deep);border:1px solid #c9dad6}.btn.outline{background:transparent;color:#fff;border:1px solid #a8d0c8;min-width:96px;white-space:nowrap}.btn.primary{flex:1;min-width:240px}.error{border:1px solid #dfb5b5;background:#fff0f0;color:#8a2525;border-radius:10px;padding:12px;margin:12px 0;font-weight:600}.subtle{border-radius:10px;background:#edf5f3;padding:11px;color:var(--deep);font-size:14px}.kpis{display:grid;grid-template-columns:1fr 1fr;gap:12px}.kpi{background:#f1f7f6;border:1px solid var(--line);padding:15px;border-radius:14px;min-width:0}.kpi strong{font-size:clamp(20px,4vw,28px);line-height:1.15;display:block;overflow-wrap:anywhere;margin:10px 0 5px;font-variant-numeric:tabular-nums}.kpi span{font-size:13px;color:var(--muted)}.kpi.heroKpi{grid-column:1/-1;background:#e3f3e9;border-color:#95c5a6;color:#145c3c}.heroKpi strong{font-size:clamp(33px,7vw,48px)}.kpi.negative{background:#fdeeee;border-color:#ddaaaa;color:#8a2525}.netrow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}.revised{background:var(--light);color:var(--green)}.tableScroll{overflow-x:auto;border:1px solid var(--line);border-radius:11px;margin:10px 0;max-width:100%}table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}thead th{background:#eaf1ef;color:var(--deep);font-weight:750}tbody tr:nth-child(even){background:#f9fbfa}tfoot th,tfoot td,.total{background:#e7f2ea;font-weight:800;color:#145c3c}table.wide{min-width:1080px;white-space:nowrap}.novTable th:first-child{width:45%}.novTable th,.novTable td{font-size:15px}.increase{display:flex;gap:12px;flex-wrap:wrap;padding:12px 0;color:var(--green);font-weight:750}details{border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:12px}summary{font-weight:750;color:var(--deep);padding:3px 0}details[open] summary{margin-bottom:10px}.warningList{padding-left:20px;font-size:14px;color:var(--muted)}.warningList li{margin:8px 0}.metadata{color:var(--muted);margin:0 0 12px}.pill{display:inline-block;border-radius:30px;background:#e8f0ed;color:#22564e;padding:4px 10px;font-size:13px;font-weight:700;margin:0 5px 5px 0}.footer{text-align:center;color:var(--muted);font-size:13px;margin:28px auto}.footer img{display:block;width:135px;max-width:75%;height:auto;margin:9px auto}.footer a{overflow-wrap:anywhere}.sr-only{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.toast{font-size:14px;color:var(--deep);margin-top:8px}.sourceList{padding-left:20px;font-size:14px}.sourceList li{margin:8px 0}.reportIntro{margin:0 0 10px}.version{font-size:12px;margin-top:14px}.sticky{background:var(--paper)}
@@ -10,7 +10,7 @@
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#09191c;--paper:#112628;--ink:#e2f1ef;--muted:#b0c8c5;--line:#345253;--teal:#246e66;--deep:#c7ede6;--green:#9ee1b7;--light:#153e2e;--yellow:#29392f;--shadow:none}.hero{background:#153d47}.notice{background:#332b1a;border-color:#6b5833}.notice h2{color:#f6c272}.notice .note{color:#dfcda8}.btn.secondary,.subtle,.kpi,.pill,thead th{background:#1a3738;color:#d8efea;border-color:#45605b}.kpi.heroKpi,tfoot th,tfoot td,.total{background:#173b2d;color:#a1e4bb;border-color:#417753}.kpi.negative,.error{background:#402323;color:#ffb4b4;border-color:#864d4d}tbody tr:nth-child(even){background:#1a2f30}a{color:#a1e0d3}input,select{border-color:#57716a}.revised{background:#173b2d}.hero h1{color:#fff}}
 @media print{@page{size:A4 landscape;margin:10mm}body{background:#fff;color:#000;font-size:10pt}.wrap{max-width:none;padding:0}.hero{background:#fff!important;color:#000!important;padding:0}.hero p,.eyebrow{color:#222}.brand img{height:38px;width:38px}.brand{padding:0}.hero h1{font-size:19pt}.notice{padding:7px;background:#fff!important;color:#000!important;font-size:9pt}.card{box-shadow:none;border:0;padding:7px;margin:0 0 10px;background:#fff!important;color:#000!important}.noPrint,#entry,#corrections,.actions,.btn,.toast{display:none!important}.kpi,.kpi.heroKpi,.revised,.total,tfoot th,tfoot td,thead th{background:#fff!important;color:#000!important}.kpi strong{font-size:19pt}.heroKpi strong{font-size:23pt}.tableScroll{overflow:visible;border:0}.wide{min-width:0!important;white-space:normal!important}table,th,td{font-size:7.5pt!important;padding:4px!important}thead{display:table-header-group}tfoot{display:table-row-group}tr{break-inside:avoid}details{border:0;padding:0}summary{font-size:12pt;color:#000}.warningList,.note,.metadata,.pill,.footer{color:#222}.novTable th,.novTable td{font-size:10pt!important}a{color:#000;text-decoration:none}.footer img{width:85px}.footer{margin:5px}.netrow,.kpis{break-inside:avoid}}
  .basisChoice{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);padding:12px;border-radius:10px;margin:8px 0;cursor:pointer}.basisChoice input{width:21px;min-height:21px;height:21px;flex:0 0 21px;margin:3px 0 0;accent-color:var(--teal)}.basisChoice small{display:block;font-size:13px;color:var(--muted);font-weight:400;margin-top:5px}.basisChoice:has(input:checked){border:2px solid var(--teal);background:var(--light);padding:11px}.estimateHint{font-size:14px;color:var(--teal);font-weight:700;display:block}.periodTable{min-width:710px;white-space:nowrap}.periodTable td:first-child,.periodTable th:first-child{white-space:normal}.periodTable .status{font-size:12px;color:var(--muted)}.basisTag{font-weight:700;color:var(--deep)}@media print{.periodTable{min-width:0!important;white-space:normal!important}.basisTag{color:#111!important}}
-/* Beta 6.1: calculation notes and accessible help. */
+/* Beta 6.2: calculation notes and accessible help. */
 .fieldLabel{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
 .fieldLabel label{flex:1;min-width:0}
 .helpBtn{flex:0 0 44px;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--paper);color:var(--teal);font-size:20px;font-weight:800;line-height:1;display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;box-shadow:none;padding:0}
@@ -46,7 +46,7 @@ body.disclaimerLocked #appShell{pointer-events:none;user-select:none}
 @media(max-width:590px){.grid{gap:10px}.fieldLabel{min-height:38px}.field{gap:3px}.formGroup{margin:10px 0}.note{line-height:1.4}.notice.compactNotice{padding:12px}.dialogHead h2{font-size:20px}.dialogBody{font-size:15px}.dialogHead,.dialogBody,.dialogFoot{padding-left:15px;padding-right:15px}.dialogBox{max-height:92vh;max-height:92dvh}}
 @media(prefers-color-scheme:dark){.helpBtn,.textBtn{color:#a1e0d3}.fieldError{color:#ffb4b4}[aria-invalid="true"]{border-color:#ffb4b4}}
 @media print{.dialogBox,.helpBtn,.textBtn,.screenDisclaimer{display:none!important}.printDisclaimer{display:block!important;color:#000!important}.printDisclaimer p{margin:3px 0}.compactNotice{padding:7px!important}.compactNotice h2{color:#000!important}.error.inlineMapped{display:none!important}}
-.announcement{background:#eaf3ff;border:2px solid #6e9cd6;color:#18395e;box-shadow:none}.announcement h2{color:#194d86;font-size:18px}.announcement p{margin:7px 0}.reportWarning{font-weight:800;color:#8a4514;background:#fff3d6;padding:8px;border-radius:7px;font-size:13px}.ackLabel{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:10px;margin-top:12px;font-size:15px}.ackLabel input{width:22px;min-width:22px;height:22px;min-height:22px;margin:2px 0 0}.dialogFoot .btn+.btn{margin-top:8px}.btn:disabled{opacity:.55;cursor:not-allowed}.policyList{margin:0;padding-left:21px}.policyList li{margin:0 0 9px}.policyLinks{display:flex;justify-content:center;gap:15px}.printBlocked,.reportTableWarning{display:none}.reportTrace{overflow-wrap:anywhere}.methodNotice{white-space:pre-line}@media(prefers-color-scheme:dark){.announcement{background:#183047;color:#d8eaff;border-color:#719acc}.announcement h2{color:#b2d6ff}.reportWarning{background:#422b10;color:#ffe7ae}}@media print{@page{margin:12mm 10mm 15mm;@bottom-center{content:'PROVISIONAL ESTIMATE — NOT OFFICIAL PENSION SANCTION | Family Pension Beta 6.1';font-size:8pt;color:#555}}body:not(.verifiedPrint) #appShell{display:none!important}body:not(.verifiedPrint) .printBlocked{display:block;color:#000;padding:10mm}body.verifiedPrint .printBlocked{display:none!important}.reportWarning{background:#fff!important;color:#000!important;border:1px solid #666}.reportTrace{font-size:8pt}.printDisclaimer{font-size:8pt}.printDisclaimer .policyList li{margin:2px 0}.printFooter{display:table-row!important}.printFooter td{font-size:7pt!important}} 
+.announcement{background:#eaf3ff;border:2px solid #6e9cd6;color:#18395e;box-shadow:none}.announcement h2{color:#194d86;font-size:18px}.announcement p{margin:7px 0}.reportWarning{font-weight:800;color:#8a4514;background:#fff3d6;padding:8px;border-radius:7px;font-size:13px}.ackLabel{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:10px;margin-top:12px;font-size:15px}.ackLabel input{width:22px;min-width:22px;height:22px;min-height:22px;margin:2px 0 0}.dialogFoot .btn+.btn{margin-top:8px}.btn:disabled{opacity:.55;cursor:not-allowed}.policyList{margin:0;padding-left:21px}.policyList li{margin:0 0 9px}.policyLinks{display:flex;justify-content:center;gap:15px}.printBlocked,.reportTableWarning{display:none}.reportTrace{overflow-wrap:anywhere}.methodNotice{white-space:pre-line}@media(prefers-color-scheme:dark){.announcement{background:#183047;color:#d8eaff;border-color:#719acc}.announcement h2{color:#b2d6ff}.reportWarning{background:#422b10;color:#ffe7ae}}@media print{@page{margin:12mm 10mm 15mm;@bottom-center{content:'PROVISIONAL ESTIMATE — NOT OFFICIAL PENSION SANCTION | Family Pension Beta 6.2';font-size:8pt;color:#555}}body:not(.verifiedPrint) #appShell{display:none!important}body:not(.verifiedPrint) .printBlocked{display:block;color:#000;padding:10mm}body.verifiedPrint .printBlocked{display:none!important}.reportWarning{background:#fff!important;color:#000!important;border:1px solid #666}.reportTrace{font-size:8pt}.printDisclaimer{font-size:8pt}.printDisclaimer .policyList li{margin:2px 0}.printFooter{display:table-row!important}.printFooter td{font-size:7pt!important}} 
  /* Minimal entry and compact report presentation */
  .simpleDetails{margin:12px 0;padding:10px 12px;border:1px solid #8da9a5;border-radius:10px}
  .simpleDetails>summary{font-weight:700;cursor:pointer;line-height:1.45;padding:4px 0}
@@ -61,8 +61,8 @@ body.disclaimerLocked #appShell{pointer-events:none;user-select:none}
  @media print{.technicalAnnex{display:block!important;font-size:8pt;overflow-wrap:anywhere}.technicalAnnex h2{font-size:12pt}.summaryActions{display:none!important}.simpleDetails>summary{font-size:12pt}}
  </style></head><body class="disclaimerLocked"><div id="appShell" inert aria-hidden="true">
 <div class="wrap"><header class="brand"><a href="https://www.gyaangoshthi.com/" target="_blank" rel="noopener"><img src="./gyaan-logo.png" alt="Gyaan Goshthi"></a><div><strong>Gyaan Goshthi</strong><small>Curiosity to Clarity · A public service initiative</small></div></header></div>
-<div class="hero"><div class="wrap"><div class="top"><div><div class="eyebrow">Family pensioners · Version 1 · Beta 6.1 · TEST ONLY</div><h1>Bank Family Pension<br>Updation &amp; Arrears Calculator</h1><p>Calculation window: March 2019 to January 2027 · default through Nov 2026</p></div><button class="btn outline noPrint" id="install" hidden>Install app</button></div><p id="offlineStatus" class="note noPrint" aria-live="polite"></p></div></div>
-<div class="printBlocked">PROVISIONAL ESTIMATE — use Print / save PDF in the current online-verified utility. No report is available from an unverified browser print.</div><main class="wrap">
+<div class="hero"><div class="wrap"><div class="top"><div><div class="eyebrow">Family pensioners · Version 1 · Beta 6.2 · TEST ONLY</div><h1>Bank Family Pension<br>Updation &amp; Arrears Calculator</h1><p>Calculation window: March 2019 to January 2027 · default through Nov 2026</p></div><button class="btn outline noPrint" id="install" hidden>Install app</button></div><p id="offlineStatus" class="note noPrint" aria-live="polite"></p></div></div>
+<div class="printBlocked">PROVISIONAL ESTIMATE — use Download PDF in the current online-verified utility. Reports are not available through browser-menu print.</div><main class="wrap">
 <section class="card notice compactNotice" aria-labelledby="noticeTitle"><h2 id="noticeTitle">Disclaimer · Beta Version</h2>
 <div class="screenDisclaimer"><p><strong>Provisional estimates for information only.</strong> Family pension updation, factors, eligibility and recovery await official rules. Actual amounts may differ.</p><button type="button" class="textBtn noPrint" id="readDisclaimer">Read full disclaimer, Terms and Privacy Policy</button></div><div class="printDisclaimer"><ul class="policyList"><li>This is a Beta Version for controlled testing. Provisional estimates for information only — not an official pension sanction.</li><li>Independent, free calculation utility. Not an official service of RBI, IBA, Government, any bank, pension authority or court.</li><li>Commercial-bank ordinary family pension at 30% from April 2021 is an existing covered-scheme provision. Retrospective 30% from March 2019, family-pension updation eligibility, merger factors, enhanced pension revision and adjustment of ex-gratia are not officially confirmed.</li><li>Calculations use available circulars, user inputs, estimates and interpretations. Actual pension and arrears may be higher, lower, zero or otherwise different. Reconstructed amounts, minimum/maximum rules and calendar-day estimates may differ from your bank records.</li><li>Verify records and results with your bank. Do not treat the report as an entitlement, recovery demand, or sole basis for spending, borrowing, investment or legal decisions.</li><li>Provided as is, without guarantee of accuracy, completeness or availability. To the extent permitted by law, the operator and developers disclaim responsibility for losses from reliance on estimates, wrong inputs or outdated copies. Statutory rights and non-excludable liability are not waived.</li><li>Standard full-time 1995-type commercial-bank family pension only. Special SBI, RBI, RRB, NPS, part-time and shared or otherwise nonstandard awards need separate verification.</li><li>Use the current online-verified release. A saved report is a historical estimate and may become outdated.</li></ul><p>Terms and Privacy Policy: https://family-pension.gyaangoshthi.com/ · Feedback: gyaangoshthi.pension@gmail.com</p></div></section>
 <section class="card announcement noPrint"><h2>Latest announcement</h2><p>Available for limited testing. Check the estimates against pension records. Final amounts depend on official bank instructions.</p><p id="releaseMessage" role="status">Internet required for calculations and reports.</p></section><section class="card" id="entry"><div class="sectionHead"><h2>Family pension details</h2><button type="button" class="btn secondary" id="sample">Load sample</button></div><p class="note">Enter the details you know. Tap ? for help. Blank optional amounts use the stated estimates or defaults.</p>
@@ -120,14 +120,14 @@ body.disclaimerLocked #appShell{pointer-events:none;user-select:none}
 <div class="actions"><button class="btn primary" type="submit">Calculate pension and arrears</button><button class="btn secondary" id="reset" type="button">Clear all</button></div>
 </form></section>
 <div id="results" hidden aria-live="polite">
-<section class="card" id="summary"><h2>Estimated arrears at a glance</h2><div class="reportWarning">PROVISIONAL ESTIMATE — NOT OFFICIAL PENSION SANCTION</div><p class="metadata" id="meta"></p><p class="basisTag" id="selectedBasis"></p><div class="kpis" id="kpis"></div><p id="summaryMethod" class="summaryMethod"></p><p class="note">Provisional estimates only. A negative difference is not a recovery demand.</p><div class="summaryActions noPrint"><button class="btn secondary" id="edit">Edit details</button><button class="btn" id="print">PDF / Print</button><button class="btn secondary" id="exportExcel" type="button">Export Excel (.xlsx)</button></div><p class="note noPrint" id="excelStatus" role="status" aria-live="polite" hidden></p></section>
+<section class="card" id="summary"><h2>Estimated arrears at a glance</h2><div class="reportWarning">PROVISIONAL ESTIMATE — NOT OFFICIAL PENSION SANCTION</div><p class="metadata" id="meta"></p><p class="basisTag" id="selectedBasis"></p><div class="kpis" id="kpis"></div><p id="summaryMethod" class="summaryMethod"></p><p class="note">Provisional estimates only. A negative difference is not a recovery demand.</p><div class="summaryActions noPrint"><button class="btn secondary" id="edit">Edit details</button><button class="btn" id="print">Download PDF</button><button class="btn secondary" id="exportExcel" type="button">Export Excel (.xlsx)</button></div><p class="note noPrint" id="pdfStatus" role="status" aria-live="polite"></p><a class="btn secondary noPrint" id="pdfRetry" hidden>Save PDF again</a><p class="note noPrint" id="excelStatus" role="status" aria-live="polite" hidden></p></section>
 <section class="card"><h2>Provisional family pension · November 2026</h2><div id="november"></div></section>
 <section class="card" id="corrections"><h2>Verify / edit existing family pension</h2><p class="note">Check estimated payments against your pension slips. Correct basic, DR and relief separately. Blank uses the estimate; zero means none. For part months, enter actual amounts for that month.</p><div class="field"><div class="fieldLabel"><label for="month">Select month</label><button type="button" class="helpBtn noPrint" aria-label="Help: Select month" aria-haspopup="dialog" data-help-title="Select month" data-help="Select the month of the existing payment you want to check or correct.">?</button></div><select id="month"></select></div><p class="subtle" id="calculated"></p><div class="field"><div class="fieldLabel"><label for="correctionScope">Apply correction to</label><button type="button" class="helpBtn noPrint" aria-label="Help: Apply correction to" aria-haspopup="dialog" data-help-title="Apply correction to" data-help="Choose a single month or an entire matching period. Applying to a period replaces earlier edits in that period. Check that every month had the same payment.">?</button></div><select id="correctionScope"><option value="month">Selected month only (default)</option><option value="period">Entire matching calculated period</option></select><small id="scopeHint"></small></div><p class="note">Period edits replace earlier edits in that period. Check that payments were identical.</p><div class="grid"><div class="field"><div class="fieldLabel"><label for="corrBP">Actual basic (₹)</label><button type="button" class="helpBtn noPrint" aria-label="Help: Actual basic (₹)" aria-haspopup="dialog" data-help-title="Actual basic (₹)" data-help="Actual basic before DR or ex-gratia.">?</button></div><input id="corrBP" type="number" min="0" step=".01" inputmode="decimal"></div><div class="field"><div class="fieldLabel"><label for="corrABP">Actual additional (₹)</label><button type="button" class="helpBtn noPrint" aria-label="Help: Actual additional (₹)" aria-haspopup="dialog" data-help-title="Actual additional (₹)" data-help="Separate additional pension without DR. 0 if none.">?</button></div><input id="corrABP" type="number" min="0" step=".01" inputmode="decimal"></div><div class="field"><div class="fieldLabel"><label for="corrDR">Actual DR (₹)</label><button type="button" class="helpBtn noPrint" aria-label="Help: Actual DR (₹)" aria-haspopup="dialog" data-help-title="Actual DR (₹)" data-help="Actual DR amount in rupees, not the rate or percentage.">?</button></div><input id="corrDR" type="number" min="0" step=".01" inputmode="decimal"></div><div class="field"><div class="fieldLabel"><label for="corrEx">Actual total ex-gratia (₹)</label><button type="button" class="helpBtn noPrint" aria-label="Help: Actual total ex-gratia (₹)" aria-haspopup="dialog" data-help-title="Actual total ex-gratia (₹)" data-help="Total actual settlement ex-gratia plus separate DR relief for this month. If the relief differs from the estimate, enter its portion in the next field.">?</button></div><input id="corrEx" type="number" min="0" step=".01" inputmode="decimal"></div><div class="field"><div class="fieldLabel"><label for="corrLegacy">Of which: separate DR relief (₹)</label><button type="button" class="helpBtn noPrint" aria-label="Help: Separate DR relief" aria-haspopup="dialog" data-help-title="Separate DR relief" data-help="Part of the total ex-gratia already entered, not an extra payment. Leave blank to use the estimated relief, limited to the total entered. Enter 0 if no separate relief was paid.">?</button></div><input id="corrLegacy" type="number" min="0" step=".01" inputmode="decimal"></div></div><div class="actions"><button class="btn" id="apply">Apply correction</button><button class="btn secondary" id="undo">Use default amounts</button></div><p class="note" id="correctStatus"></p><div id="correctionError" class="error" role="alert" hidden></div></section>
-<section class="card"><h2>Existing pension · period-wise review</h2><p class="note">Amounts in ₹, grouped by matching periods. Part-month amounts, if selected, are shown separately. Tap Edit to correct a month or period. Actual DR may differ from the schedule; totals are calculated. Separate relief breakdown is shown in the November comparison and Excel report.</p><details open><summary>Basic, DR and ex-gratia by period</summary><div class="tableScroll" id="periodReview"></div></details></section>
-<section class="card"><h2>Arrears report</h2><p class="note">Tap to expand. All amounts are in ₹. Print / PDF includes all three reports.</p><details><summary>Financial-year-wise arrears</summary><div class="tableScroll" id="fy"></div></details><details><summary>Settlement-wise arrears</summary><div class="tableScroll" id="settlements"></div></details><details><summary>Month-wise arrears</summary><div class="tableScroll" id="monthly"></div></details><p class="subtle" id="recon"></p></section>
+<section class="card"><h2>Existing pension · period-wise review</h2><p class="note">Amounts in ₹, grouped by matching periods. Part-month amounts, if selected, are shown separately. Tap Edit to correct a month or period. Actual DR may differ from the schedule; totals are calculated. Separate relief breakdown is shown in the November comparison, PDF and Excel reports.</p><details open><summary>Basic, DR and ex-gratia by period</summary><div class="tableScroll" id="periodReview"></div></details></section>
+<section class="card"><h2>Arrears report</h2><p class="note">Tap to expand. All amounts are in ₹. The downloaded PDF includes all three reports.</p><details><summary>Financial-year-wise arrears</summary><div class="tableScroll" id="fy"></div></details><details><summary>Settlement-wise arrears</summary><div class="tableScroll" id="settlements"></div></details><details><summary>Month-wise arrears</summary><div class="tableScroll" id="monthly"></div></details><p class="subtle" id="recon"></p></section>
 <details id="calculationNotes" class="card simpleDetails"><summary>Calculation assumptions and important notes</summary><div id="basis"></div><ul class="warningList" id="warnings"></ul></details><section class="technicalAnnex card"><h2>Report details and acknowledgement record</h2><p class="note reportTrace" id="reportTrace"></p></section></div>
 <section class="card"><details><summary>Reference documents and assumptions</summary><ul class="sourceList"><li><a href="https://www.indianbank.bank.in/wp-content/uploads/2019/04/PENSION-REGULATIONS-1995-AMENDED-UPTO-XI-BPS-1.pdf" target="_blank" rel="noopener">Indian Bank pension regulations — Appendix III</a>: historical slabs and family pension basis.</li><li><a href="https://financialservices.gov.in/beta/sites/default/files/2023-11/Central-Bank-of-India-Employees%D1%82%D0%90%D0%A9-Pension-Amendment-Regulations-2017.pdf" target="_blank" rel="noopener">Central Bank of India Gazette amendment 2017</a>: eligible pay and allowance, minima and historical rates.</li><li><a href="https://www.govtstaff.com/wp-content/uploads/2024/08/IBA-DR-17-08-2024-1723893351551.pdf" target="_blank" rel="noopener">IBA 17 August 2024 alternate DR circular</a>: banks that had not yet implemented neutralisation.</li><li><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=1748926&amp;lang=2&amp;reg=48" target="_blank" rel="noopener">Ministry of Finance / PIB, 25 August 2021</a> — uniform 30% ordinary family pension.</li><li><a href="https://financialservices.gov.in/beta/sites/default/files/2022-10/Bank%20of%20Baroda%28Employees_%29%20Pension%20Regulation%2C%201995.pdf" target="_blank" rel="noopener">Bank of Baroda Pension Regulations, 1995 — Regulation 39 and Appendix III</a>.</li><li><a href="https://aibea.in/family-pension-clarification-from-iba-no-change-in-minimum-family-pension/" target="_blank" rel="noopener">IBA clarification (AIBEA), 30 June 2022</a> — earlier minimum continues.</li><li><a href="https://egazette.gov.in/WriteReadData/2023/247887.pdf" target="_blank" rel="noopener">Gazette amendment for 2012 cohort</a>; <a href="https://sbipacc.org/admin/images/circulars/202_1717405501-Revision_of_Staff_Family_Pension_wef_01_04_2021_dt_03_11_2021-1.pdf" target="_blank" rel="noopener">2021 circular comparing ordinary rates and date of change</a> (cross-check only, SBI special scheme not automatically covered).</li><li>IBA circular HR&amp;IR/2024-25/XIIBPS/G2/1506, 14 October 2024 — 12th BPS ordinary family pension minima (₹5,075 / ₹6,240 / ₹8,105 according to pay band).</li><li><a href="https://egazette.gov.in/WriteReadData/2023/249959.pdf" target="_blank" rel="noopener">RBI Pension (Amendment) Regulations, 2023</a> — confirms RBI 30% family pension from March 2019.</li><li><a href="https://airiefvision.wordpress.com/2023/12/16/information-desk-rbi-on-revision-of-family-pension/" target="_blank" rel="noopener">RBI family pension circular of 11 December 2023 (reproduced by AIRIEF)</a> — RBI-specific recalculation and factors. <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217553&amp;lang=1&amp;reg=1" target="_blank" rel="noopener">Ministry of Finance, January 2026</a> — 1.43 revision from November 2022. The commercial-bank model does not copy RBI-specific minimum or implementation timing.</li><li><a href="https://www.unionbankofindia.co.in/pdf/12th-Bipartite-Settlement-AIBEA.pdf" target="_blank" rel="noopener">12th BPS, 8 March 2024</a> — DR and ex-gratia.</li><li><a href="https://borrss.org/media/pdfs/DFS-02-24-17-Jan-24_Merged-2.pdf" target="_blank" rel="noopener">IBA DR neutralisation circular, 16 October 2023</a>.</li><li><a href="https://www.unionbankofindia.bank.in/pdf/sc-102750-2026-dearness-relief-payable-to-pensioners-for-the-period-august-2026-to-january-2027.pdf" target="_blank" rel="noopener">Union Bank staff circular, 4 August 2026 (IBA DR annexure)</a> — current cohort rates.</li><li><a href="https://www.canarabank.bank.in/documents/d/guest/cbe-pen-reg-1995-30-05-2026" target="_blank" rel="noopener">Canara Bank Employees’ Pension Regulations (updated May 2026)</a> — Regulation 36 and Appendix II(8)–(9): minimum-pension DR exception; Regulation 52: family pension commencement.</li><li><a href="https://api.sci.gov.in/supremecourt/2016/4295/4295_2016_2_1501_77172_Judgement_11-Dec-2026.pdf" target="_blank" rel="noopener">Supreme Court judgment, 11 December 2026</a> — eligible retirees and the regulatory exercise; family pension implementation remains unconfirmed.</li><li>Illustrative multipliers are based on a successive-settlement merger/load model, not notified commercial-bank family pension CF. DR rates available through January 2027. Supreme Court judgment supplied for reference (CA 7993/2023, 11 December 2026, paras 43–46); family extension and mechanics await explicit implementation guidance.</li></ul></details><p class="note">Calculations stay on your device. The app does not send or permanently save pension inputs. Install using your browser’s Add to Home Screen or Install option. New calculations and exports require a live release check. Cached versions and saved reports cannot be recalled remotely.</p></section>
-<footer class="footer"><div class="noPrint policyLinks"><button class="textBtn" type="button" data-policy-section="terms">Terms of Use</button><button class="textBtn" type="button" data-policy-section="privacy">Privacy Policy</button></div>Designed and Developed by<br><strong>Ajay Jani, Ex. Executive BoB, for Benisson Softech</strong><img src="./benisson-logo.png" alt="Benisson Softech — Serving the Solutions"><a href="mailto:gyaangoshthi.pension@gmail.com">gyaangoshthi.pension@gmail.com</a><p class="version">Family Pension · Version 1 Beta 6.1 · <a href="https://www.gyaangoshthi.com/">www.gyaangoshthi.com</a></p></footer>
+<footer class="footer"><div class="noPrint policyLinks"><button class="textBtn" type="button" data-policy-section="terms">Terms of Use</button><button class="textBtn" type="button" data-policy-section="privacy">Privacy Policy</button></div>Designed and Developed by<br><strong>Ajay Jani, Ex. Executive BoB, for Benisson Softech</strong><img src="./benisson-logo.png" alt="Benisson Softech — Serving the Solutions"><a href="mailto:gyaangoshthi.pension@gmail.com">gyaangoshthi.pension@gmail.com</a><p class="version">Family Pension · Version 1 Beta 6.2 · <a href="https://www.gyaangoshthi.com/">www.gyaangoshthi.com</a></p></footer>
 </main></div>
 <dialog id="disclaimerDialog" class="dialogBox noPrint" role="dialog" aria-labelledby="disclaimerTitle" aria-modal="true" closedby="none" open>
  <div class="dialogHead"><h2 id="disclaimerTitle" tabindex="-1">Important disclaimer</h2></div>
@@ -139,7 +139,7 @@ body.disclaimerLocked #appShell{pointer-events:none;user-select:none}
  <div class="dialogBody"><p id="helpMessage"></p></div>
  <div class="dialogFoot"><button class="btn" type="button" id="closeHelp">OK</button></div>
 </dialog>
-<script>/* Family pension independent calculation engine, v1.0-beta6.1. No network calls. */
+<script>/* Family pension independent calculation engine, v1.0-beta6.2. No network calls. */
 const FP=(()=>{
  const START='2019-03', END='2027-01', NOV='2026-11', APR='2021-04', OCT='2022-10';
  const bands=[
@@ -366,7 +366,7 @@ if(typeof module!=='undefined')module.exports=FP;
 </script>
 <script>'use strict';
 const $=s=>document.getElementById(s);
-const FP_ENGINE="family-1.6.1-contact-update", FP_POLICY="2026-12-16-family-v2", FP_DATA="2026-12-15", FP_THROUGH="2027-01";
+const FP_ENGINE="family-1.6.2-pdf-download", FP_POLICY="2026-12-16-family-v2", FP_DATA="2026-12-15", FP_THROUGH="2027-01";
 const FP_DISCLAIMER=["This is a Beta Version for controlled testing. Provisional estimates for information only — not an official pension sanction.", "Independent, free calculation utility. Not an official service of RBI, IBA, Government, any bank, pension authority or court.", "Commercial-bank ordinary family pension at 30% from April 2021 is an existing covered-scheme provision. Retrospective 30% from March 2019, family-pension updation eligibility, merger factors, enhanced pension revision and adjustment of ex-gratia are not officially confirmed.", "Calculations use available circulars, user inputs, estimates and interpretations. Actual pension and arrears may be higher, lower, zero or otherwise different. Reconstructed amounts, minimum/maximum rules and calendar-day estimates may differ from your bank records.", "Verify records and results with your bank. Do not treat the report as an entitlement, recovery demand, or sole basis for spending, borrowing, investment or legal decisions.", "Provided as is, without guarantee of accuracy, completeness or availability. To the extent permitted by law, the operator and developers disclaim responsibility for losses from reliance on estimates, wrong inputs or outdated copies. Statutory rights and non-excludable liability are not waived.", "Standard full-time 1995-type commercial-bank family pension only. Special SBI, RBI, RRB, NPS, part-time and shared or otherwise nonstandard awards need separate verification.", "Use the current online-verified release. A saved report is a historical estimate and may become outdated."];
 const form=$('pensionForm'), ids=[...form.querySelectorAll('input[id],select[id]')].map(el=>el.id).filter(id=>!['basisMarch','basisApril'].includes(id));
 const read=(strict=false)=>{const input=Object.fromEntries(ids.map(id=>[id,$(id).value]));const dates=FP.deriveDates(input,strict),cohort=FP.cohortInfo(dates.cohort,input.category);if(cohort&&cohort.g>7){input.neutralMode='notApplicable';input.neutralMonth='';input.legacy='';input.legacyStart='';}if(input.neutralMode!=='actual')input.neutralMonth='';if(input.scenario==='ordinary')input.exTreatment='retain';return {...input,revisionBasis:$('basisApril').checked?'april':'march',...dates};};
@@ -376,7 +376,7 @@ const fmt=x=>{if(!Number.isFinite(x))throw Error('A calculation value is invalid
 const rs=x=>'₹'+fmt(x), mname=x=>new Date(x+'-01T00:00:00Z').toLocaleDateString('en-IN',{month:'short',year:'numeric',timeZone:'UTC'});
 const esc=x=>String(x??'').replace(/[&<>"']/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[k]));
 let active=null, lastInput=null, overrides={}, installEvent=null;
-let policyAcceptedAt='',methodAcceptedAt='',acceptedMethodKey='',operationGeneration=0,busy=false,printPermit=false;
+let policyAcceptedAt='',methodAcceptedAt='',acceptedMethodKey='',operationGeneration=0,busy=false;
 const policyReady=()=>!!policyAcceptedAt;
 const methodLabel=m=>m==='rounded'?'Two-decimal cumulative CF':'Full-precision cumulative CF';
 const methodKey=i=>JSON.stringify([i.cfMethod,i.revisionBasis,i.scenario,i.exTreatment,i.factorBasis,i.neutralMode,i.neutralMonth]);
@@ -399,7 +399,7 @@ async function verifyRelease(){
  }catch(e){const msg=e.name==='AbortError'||e instanceof TypeError||e instanceof SyntaxError?'Unable to verify online. Reconnect and try again.':e.message;$('releaseMessage').textContent=msg;throw Error(msg);}finally{clearTimeout(timeout);}
 }
 function stamp(r,check){r.trace={...check,policyAcceptedAt,methodAcceptedAt,generatedAt:new Date().toISOString()};return r;}
-function traceText(r){const t=r.trace;if(!t)return '';return 'Family Pension Version 1 Beta 6.1 (TEST ONLY) · Engine '+t.engine+' · Policy '+t.policy+' · Data '+t.dataVersion+' · '+methodLabel(r.cfMethod)+' · Device time (UTC) '+t.generatedAt+' · Release verified '+t.checkedAt+' · Policy acknowledged '+t.policyAcceptedAt+' · Method acknowledged '+t.methodAcceptedAt+' (local click, not verified identity/signature).';}
+function traceText(r){const t=r.trace;if(!t)return '';return 'Family Pension Version 1 Beta 6.2 (TEST ONLY) · Engine '+t.engine+' · Policy '+t.policy+' · Data '+t.dataVersion+' · '+methodLabel(r.cfMethod)+' · Device time (UTC) '+t.generatedAt+' · Release verified '+t.checkedAt+' · Policy acknowledged '+t.policyAcceptedAt+' · Method acknowledged '+t.methodAcceptedAt+' (local click, not verified identity/signature).';}
 async function verifyReport(r){if(!policyReady()||!r||!r.trace||$('results').hidden||acceptedMethodKey!==methodKey(lastInput)||!methodAcceptedAt)throw Error('Calculate again and acknowledge the selected method.');const gen=operationGeneration,check=await verifyRelease();if(gen!==operationGeneration||active!==r||$('results').hidden)throw Error('Inputs changed. Calculate again.');stamp(r,check);$('reportTrace').textContent=traceText(r);$('summaryMethod').textContent='Calculation method: '+methodLabel(r.cfMethod)+'.';return r;}
 
 function toggle(){
@@ -438,7 +438,7 @@ function kpi(title,value,sub,cls=''){return '<div class="kpi '+cls+'"><div>'+esc
 const keys=['oldBP','oldABP','oldDR','oldEx','paid','newBP','newABP','newDR','newEx','payable','diff'];
 const headings=['Existing BP','Existing AFP','Existing DR','Existing ex-gratia','Total paid / estimated','Revised BP','Revised AFP','Revised DR','Scenario ex-gratia','Total receivable','Net difference'];
 function table(list,total,monthly=false){
- const header='<thead><tr><th>Period</th>'+(monthly?'<th>Rate type</th><th>Stage CF</th>':'<th>Months</th>')+headings.map(h=>'<th>'+h+'</th>').join('')+'</tr><tr class="printFooter reportTableWarning"><td colspan="'+(monthly?14:13)+'">PROVISIONAL ESTIMATE — NOT OFFICIAL PENSION SANCTION · Family Beta 6.1</td></tr></thead>';
+ const header='<thead><tr><th>Period</th>'+(monthly?'<th>Rate type</th><th>Stage CF</th>':'<th>Months</th>')+headings.map(h=>'<th>'+h+'</th>').join('')+'</tr><tr class="printFooter reportTableWarning"><td colspan="'+(monthly?14:13)+'">PROVISIONAL ESTIMATE — NOT OFFICIAL PENSION SANCTION · Family Beta 6.2</td></tr></thead>';
  const tr=([label,r],isTotal=false)=>'<tr><th scope="row">'+esc(label)+'</th><td>'+esc(monthly?(isTotal?'':r.type):r.months)+'</td>'+(monthly?'<td>'+(isTotal?'':formatCF(r.factor,active?.cfMethod))+'</td>':'')+keys.map(k=>'<td>'+fmt(r[k])+'</td>').join('')+'</tr>';
  return '<table class="wide">'+header+'<tbody>'+list.map(x=>tr(x)).join('')+'</tbody><tfoot>'+tr(['Total',total],true)+'</tfoot></table>';
 }
@@ -461,6 +461,7 @@ function showCorrection(){
  $('correctionError').hidden=true;updateScope();
 }
 function render(r,selected){
+ if(typeof clearFamilyPdfLink==='function')clearFamilyPdfLink();
  active=r;const t=r.total,first=r.rows[0]?.month,last=r.rows.at(-1)?.month,i=lastInput;$('reportTrace').textContent=traceText(r);$('summaryMethod').textContent='Calculation method: '+methodLabel(r.cfMethod)+'.';
  $('meta').innerHTML='<span class="pill">'+esc(i.name.trim()||'Family pensioner')+'</span><span class="pill">'+r.n+'th BPS</span><span class="pill">'+esc(i.category==='Workman'?'Staff':i.category)+'</span><br>'+esc(first?mname(first)+' – '+mname(last)+' · '+t.months+' pension months'+(r.partialMonths?' ('+r.partialMonths+' incomplete/split estimates)':''):'No included months in the covered period');
  $('selectedBasis').textContent=r.basisNote;
@@ -513,12 +514,7 @@ async function correction(clear){
  const old=active,gen=operationGeneration;busy=true;try{const check=await verifyRelease();if(gen!==operationGeneration||active!==old)throw Error('Inputs changed. Calculate again.');const r=stamp(FP.calculate(lastInput,next),check);overrides=next;render(r,m);}catch(err){showError('correctionError',err.message||'Check correction.');}finally{busy=false;}
 }
 $('apply').addEventListener('click',()=>correction(false));$('undo').addEventListener('click',()=>correction(true));
-let detailsBefore=[];
-function openReports(){if(detailsBefore.length)return;detailsBefore=[...$('results').querySelectorAll('details')].map(d=>[d,d.open]);detailsBefore.forEach(([d])=>d.open=true);}
-function closeReports(){detailsBefore.forEach(([d,open])=>d.open=open);detailsBefore=[];}
-window.addEventListener('beforeprint',()=>{if(printPermit){document.body.classList.add('verifiedPrint');openReports();}else document.body.classList.remove('verifiedPrint');});
-window.addEventListener('afterprint',()=>{closeReports();printPermit=false;document.body.classList.remove('verifiedPrint');});
-$('print').addEventListener('click',async()=>{if(busy)return;busy=true;try{await verifyReport(active);printPermit=true;document.body.classList.add('verifiedPrint');openReports();window.print();setTimeout(()=>{printPermit=false;document.body.classList.remove('verifiedPrint');closeReports();},60000);}catch(e){showError('inputError',e.message);$('releaseMessage').scrollIntoView({block:'center'});}finally{busy=false;}});
+// Browser-menu print remains blocked; use the online-verified direct PDF download.
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvent=e;$('install').hidden=false;});
 $('install').addEventListener('click',async()=>{if(!installEvent)return;try{await installEvent.prompt();await installEvent.userChoice;}catch{}finally{installEvent=null;$('install').hidden=true;}});
 window.addEventListener('appinstalled',()=>{$('install').hidden=true;installEvent=null;$('offlineStatus').textContent='App installed. Connect to verify release before calculations or exports.';});
@@ -530,13 +526,13 @@ window.addEventListener('online',()=>{$('offlineStatus').textContent='Online —
 toggle();updatePreview();
 </script>
 <script>
-/* Family Pension Beta 6.1 — independent, values-only XLSX report exporter. */
+/* Family Pension Beta 6.2 — independent, values-only XLSX report exporter. */
 (() => {
  'use strict';
  const button=document.getElementById('exportExcel'), status=document.getElementById('excelStatus');
  const MIME='application/vnd.openxmlformats-officedocument.spreadsheetml.sheet';
  const disclaimer=FP_DISCLAIMER.join(' ');
- const source='Gyaan Goshthi | Designed and developed by Ajay Jani, Ex. Executive BoB, for Benisson Softech | gyaangoshthi.pension@gmail.com | Family Pension Version 1 Beta 6.1';
+ const source='Gyaan Goshthi | Designed and developed by Ajay Jani, Ex. Executive BoB, for Benisson Softech | gyaangoshthi.pension@gmail.com | Family Pension Version 1 Beta 6.2';
  const amounts=['oldBP','oldABP','oldDR','oldEx','paid','newBP','newABP','newDR','newEx','payable','diff'];
  const amountLabels=['Existing BP','Existing AFP','Existing DR','Existing ex-gratia / relief','Paid / estimated','Scenario BP','Scenario AFP','Scenario DR','Scenario ex-gratia / relief','Scenario total','Estimated difference'];
  const rowValues=(r,keys)=>keys.map(key=>r[key]);
@@ -628,7 +624,7 @@ toggle();updatePreview();
   const existing=table('Existing monthly review',existingRows,[15,15,...Array(14).fill(23)]);
   const policy=table('Disclaimer and methodology',[['PROVISIONAL ESTIMATE — NOT OFFICIAL PENSION SANCTION','Details'],...FP_DISCLAIMER.map((v,j)=>['Disclaimer '+(j+1),v]),['Method',methodNotice(i)],['Trace',traceText(r)],['Terms / Privacy','https://family-pension.gyaangoshthi.com/'],['Contact','gyaangoshthi.pension@gmail.com'],['Data / model','Data through January 2027; selected assumptions are not an approved family pension updation.']], [53,110]);policy.wrapText=true;
   return [summary,november,fy,settlement,monthly,periods,existing,policy].map(sh=>{
-   if(sh!==policy){const warning='PROVISIONAL ESTIMATE — NOT OFFICIAL PENSION SANCTION | '+methodLabel(r.cfMethod)+' | Family Beta 6.1 | Data '+FP_DATA+' | '+r.trace.generatedAt.slice(0,10);sh.rows.unshift([warning]);sh.headers=sh.headers.map(x=>x+1);sh.totals=sh.totals.map(x=>x+1);if(sh.precisionRows)sh.precisionRows=r.cfMethod==='exact'?sh.precisionRows.map(x=>x+1):[];if(sh.precisionCols&&r.cfMethod==='rounded')sh.precisionCols=[];sh.topWarning=true;sh.rows.push([warning]);}
+   if(sh!==policy){const warning='PROVISIONAL ESTIMATE — NOT OFFICIAL PENSION SANCTION | '+methodLabel(r.cfMethod)+' | Family Beta 6.2 | Data '+FP_DATA+' | '+r.trace.generatedAt.slice(0,10);sh.rows.unshift([warning]);sh.headers=sh.headers.map(x=>x+1);sh.totals=sh.totals.map(x=>x+1);if(sh.precisionRows)sh.precisionRows=r.cfMethod==='exact'?sh.precisionRows.map(x=>x+1):[];if(sh.precisionCols&&r.cfMethod==='rounded')sh.precisionCols=[];sh.topWarning=true;sh.rows.push([warning]);}
    return sh;
   });
  }
@@ -702,7 +698,7 @@ toggle();updatePreview();
 
 </script>
 <script>
-/* Family Pension Beta 6.1 presentation controls. No pension data is stored. */
+/* Family Pension Beta 6.2 presentation controls. No pension data is stored. */
 (()=>{
  'use strict';
  const get=id=>document.getElementById(id);
@@ -779,4 +775,183 @@ toggle();updatePreview();
  get('sample').addEventListener('click',()=>{if(get('inputError').hidden)clearInline('inputError');});
 })();
 
-</script></body></html>
+</script><script>
+/* Family Pension Beta 6.2: direct local PDF; reads verified calculated values only. */
+function buildFamilyPDF(r,i){
+ const W=842,H=595,M=30,T=W-2*M,ink='0.10 0.20 0.24',teal='0.10 0.32 0.35',gray='0.35 0.41 0.43';
+ const widthTable=[[278,278,355,556,556,889,667,191,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,278,278,584,584,584,556,1015,667,667,722,722,667,611,778,722,278,500,667,556,833,722,778,667,778,722,667,611,722,667,944,667,667,611,278,278,278,469,556,333,556,556,500,556,556,278,556,556,222,222,500,222,833,556,556,556,556,333,500,278,556,500,722,500,500,500,334,260,334,584],[278,333,474,556,556,889,722,238,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,333,333,584,584,584,611,975,722,722,722,722,667,611,778,722,278,556,722,611,833,722,778,667,778,722,667,611,722,667,944,667,667,611,333,278,333,584,556,333,556,611,556,611,556,333,611,611,278,278,556,278,889,611,611,611,611,389,556,333,611,556,778,556,556,500,389,280,389,584]];
+ const ascii=s=>String(s??'').replace(/₹/g,'Rs. ').replace(/[‐‑‒–—−]/g,'-').replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/[·•]/g,' | ').replace(/×/g,'x').replace(/…/g,'...').replace(/\u00a0/g,' ').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^\x20-\x7e\n]/g,'?');
+ const literal=s=>'('+ascii(s).replace(/[\\()]/g,'\\$&').replace(/\n/g,' ')+')';
+ const width=(s,size,bold=false)=>[...ascii(s)].reduce((a,c)=>a+(widthTable[bold?1:0][c.charCodeAt(0)-32]||556),0)*size/1000;
+ const num=x=>{if(!Number.isFinite(x))throw Error('Invalid report value. Calculate again.');return new Intl.NumberFormat('en-IN',{minimumFractionDigits:0,maximumFractionDigits:2}).format(x)};
+ const n2=x=>new Intl.NumberFormat('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2}).format(x);
+ const reportMonth=x=>x.month+(x.partial?' ('+x.days+'/'+x.daysInMonth+' days/split)':'')+(x.month>'2026-11'?' [estimate]':'');
+ const pages=[];let stream=[],y=0;const images=[];
+ function rect(x,top,w,h,color){stream.push(color+' rg '+x+' '+(H-top-h)+' '+w+' '+h+' re f');}
+ function draw(s,x,top,size=10,bold=false,color=ink){stream.push('BT '+color+' rg /'+(bold?'F2':'F1')+' '+size+' Tf 1 0 0 1 '+x.toFixed(2)+' '+(H-top-size).toFixed(2)+' Tm '+literal(s)+' Tj ET');}
+ function line(x1,x2,top,color='0.83 0.87 0.88'){stream.push(color+' RG 0.5 w '+x1+' '+(H-top)+' m '+x2+' '+(H-top)+' l S');}
+ function wrap(s,max,size,bold=false){
+  const lines=[];for(const part of ascii(s).split('\n')){let current='';for(let word of part.split(/\s+/).filter(Boolean)){
+   if(width(word,size,bold)>max){if(current){lines.push(current);current=''}let frag='';for(const c of word){if(frag&&width(frag+c,size,bold)>max){lines.push(frag);frag=''}frag+=c;}current=frag;continue;}
+   if(current&&width(current+' '+word,size,bold)>max){lines.push(current);current=word}else current+=(current?' ':'')+word;
+  }lines.push(current)}return lines;
+ }
+ function newPage(section){
+  if(stream.length)pages.push(stream);
+  stream=[];rect(0,0,W,46,teal);draw('GYAAN GOSHTHI',M,9,15,true,'1 1 1');draw('FAMILY PENSION | Version 1 Beta 6.2 | TEST ONLY',W-315,13,10,true,'1 1 1');
+  draw(section,M,57,15,true,teal);y=80;
+ }
+ function ensure(h,section='Report continued'){if(y+h>H-43)newPage(section);}
+ function para(s,size=10,color=ink,bold=false,section='Report continued'){
+  const lines=wrap(s,T,size,bold);ensure(Math.min(lines.length*(size+3)+5,H-130),section);for(const l of lines){ensure(size+4,section);draw(l,M,y,size,bold,color);y+=size+3;}y+=5;
+ }
+ function heading(s){ensure(33,s);draw(s,M,y,13,true,teal);y+=22;}
+ function twoCol(items){
+  const rows=items.map(([k,v])=>[k,v]);table('Pension details',['Particular','Value'],rows,[260,T-260],{numericCols:[],size:10});
+ }
+ function table(section,labels,rows,widths,opts={}){
+  const size=opts.size||8.6,nums=opts.numericCols??labels.map((_,i)=>i).slice(1),totalIndex=opts.totalIndex;
+  const startHeader=()=>{const ls=labels.map((l,i)=>wrap(l,widths[i]-10,size,true));const h=Math.max(20,Math.max(...ls.map(v=>v.length))*(size+2)+10);
+   ensure(h+22,section);rect(M,y,T,h,teal);let x=M;ls.forEach((parts,i)=>{parts.forEach((p,j)=>draw(p,x+5,y+4+j*(size+2),size,true,'1 1 1'));x+=widths[i]});y+=h;return h;};
+  startHeader();
+  rows.forEach((row,i)=>{
+   const bold=i===totalIndex, cells=row.map((v,j)=>{const s=typeof v==='number'?num(v):String(v??'');let fontSize=size;if(nums.includes(j)&&width(s,fontSize,bold)>widths[j]-10)fontSize=Math.max(6.5,fontSize*(widths[j]-10)/width(s,fontSize,bold));return {fontSize,lines:nums.includes(j)&&width(s,fontSize,bold)<=widths[j]-10?[s]:wrap(s,widths[j]-10,fontSize,bold)};});
+   const h=Math.max(17,Math.max(...cells.map(c=>c.lines.length*(c.fontSize+2)))+6);
+   if(y+h+(i===totalIndex-1?30:0)>H-43){newPage(section+' (continued)');startHeader();}
+   if(bold)rect(M,y,T,h,'0.85 0.93 0.89');else if(i%2===1)rect(M,y,T,h,'0.95 0.97 0.97');
+   let x=M;cells.forEach((c,j)=>{c.lines.forEach((l,k)=>{const px=nums.includes(j)?x+widths[j]-5-width(l,c.fontSize,bold):x+5;draw(l,px,y+4+k*(c.fontSize+2),c.fontSize,bold);});x+=widths[j]});line(M,W-M,y+h);y+=h;
+  });y+=11;
+ }
+ function nameLine(name){
+  if(!name){para('Family pensioner: Not entered');return;}
+  if(/^[\x20-\x7e]+$/.test(name)){para('Family pensioner: '+name,11,ink,true);return;}
+  // Preserve names in Indic and other scripts using device font rendering, without uploading name or adding a font dependency.
+  try{const c=document.createElement('canvas');c.width=1800;c.height=70;const ctx=c.getContext('2d');if(!ctx)throw Error('Canvas unavailable');ctx.fillStyle='#ffffff';ctx.fillRect(0,0,c.width,c.height);ctx.font='bold 32px sans-serif';ctx.fillStyle='#19333d';ctx.textBaseline='middle';ctx.fillText('Family pensioner: '+name,0,35,1780);const base=c.toDataURL('image/jpeg',.92).split(',')[1];const bytes=atob(base);let hex='';for(let i=0;i<bytes.length;i++)hex+=bytes.charCodeAt(i).toString(16).padStart(2,'0');const id=images.length;images.push({w:c.width,h:c.height,hex:hex+'>'});stream.push('q 750 0 0 29.17 '+M+' '+(H-y-30)+' cm /Im'+id+' Do Q');y+=36;}
+  catch{para('Family pensioner: Name shown in the online report (script not available in this PDF).');}
+ }
+ const t=r.total,n=r.november;
+ const vals=(x,ks)=>ks.map(k=>x[k]);
+ const moneyKeys=['oldBP','oldABP','oldDR','oldEx','paid','newBP','newABP','newDR','newEx','payable','diff'];
+ const moneyHead=['Existing BP','Existing AFP','Existing DR','Existing relief','Existing total','Revised BP','Revised AFP','Revised DR','Revised relief','Scenario total','Net difference'];
+ const blank=v=>v===undefined||v===null||v===''?'Not supplied':String(v);
+ const category=i.category==='Workman'?'Staff (clerical / subordinate)':i.category;
+ const mode=r.scenario==='merger'?'Illustrative settlement merger and 10% loading':'30% basis only (no loaded merger)';
+ const factor=v=>formatCF(v,r.cfMethod);
+ const first=r.rows[0]?.month,last=r.rows.at(-1)?.month;
+ newPage('Estimated family pension and arrears report');
+ para('PROVISIONAL ESTIMATE - NOT OFFICIAL PENSION SANCTION | CONTROLLED TESTING ONLY',11,'0.55 0.19 0.10',true);
+ nameLine(i.name?.trim());para(category+' | '+r.n+'th BPS | '+(i.retired==='yes'?'Retirement: '+i.retirement:'Death in service')+' | Death: '+i.death+' | Family pension from: '+i.commence,10);
+ para(first?mname(first)+' to '+mname(last)+' | '+t.months+' pension month(s), '+r.partialMonths+' incomplete/split estimate(s)':'No included family pension months in the selected period.',10);
+ const cardW=(T-16)/3,cards=[['ESTIMATED ARREARS / DIFFERENCE',t.diff],['EXISTING PENSION / ESTIMATED',t.paid],['ESTIMATED REVISED PENSION',t.payable]];
+ ensure(72);cards.forEach(([label,v],j)=>{const x=M+j*(cardW+8);rect(x,y,cardW,65,j===0?'0.83 0.93 0.87':'0.92 0.96 0.97');draw(label,x+10,y+8,9,true,teal);const str='Rs. '+n2(v),sz=Math.min(20,(cardW-20)*20/width(str,20,true));draw(str,x+10,y+25,sz,true);});y+=77;
+ para(r.basisNote+' '+methodLabel(r.cfMethod)+'. '+mode+'. Existing payments are estimates unless corrected. A negative difference is not a recovery demand.',10);
+ twoCol([
+ ['Ordinary basic / additional (monthly)',num(r.ordinaryBP)+' / '+num(r.ordinaryABP)],
+ ['Earlier ordinary basic / additional (monthly)',r.rows.some(x=>x.type.includes('Ordinary')&&x.month<'2021-04')?num(r.old.bp)+' / '+num(r.old.abp)+(r.oldEstimated?' (estimated)':' (entered)'):'Not applicable'],
+ ['Enhanced family pension',i.enhanced==='yes'?'Yes; last date '+i.enhancedEnd:'No'],
+ ['Settlement ex-gratia / standalone relief',num(r.ex)+' / '+num(r.legacy)],
+ ['Settlement ex-gratia treatment',r.exTreatment==='recover'?'Adjusted provisionally':'Retained'],
+ ['Selected CF - 11th / 12th stage',r.scenario==='merger'?factor(r.f11)+' / '+factor(r.f12):'1 / 1 (no loaded merger)'],
+ ['Selected arrears period',r.arrearsStart+' through '+r.reportThrough],
+ ['Actual-payment corrections',r.rows.filter(x=>x.corrected).length+' month(s)']
+ ]);
+ newPage('Provisional family pension - November 2026');
+ if(n){
+  para('Rate type: '+n.type+' | Applied CF: '+factor(n.factor)+' | Historical DR: '+n.rateLabel+(n.partial?' | '+n.days+' of '+n.daysInMonth+' days / split estimate':'')+' | '+(n.corrected?'Existing includes actual payment adjustments':'Existing reconstructed from pension details'),10);
+  const rows=[['Basic family pension',n.oldBP,n.newBP],['Additional family pension',n.oldABP,n.newABP],['Total basic',n.oldBP+n.oldABP,n.newBP+n.newABP],['Dearness relief',n.oldDR,n.newDR],['Settlement ex-gratia',n.oldSettlementEx,n.newSettlementEx],['Separate DR relief',n.oldLegacy,n.newLegacy],['Net family pension',n.paid,n.payable]];
+  table('November comparison',['Particulars','Existing','Provisional scenario'],rows,[T*.5,T*.25,T*.25],{size:11,totalIndex:rows.length-1});
+  para('Estimated '+(n.partial?'part-month / split':'monthly')+' change: Rs. '+n2(n.diff)+' | '+(n.paid>0?(n.diff/n.paid*100).toFixed(2)+'%':'N/A')+' of existing net family pension.',12,teal,true);
+  para('No commutation deduction. '+(n.partial?'The included amounts are not a full monthly rate. ':'')+'Separate DR relief: '+(r.scenario==='merger'?'absorbed in merger.':'retained without merger.')+' Settlement ex-gratia: '+(r.exTreatment==='recover'?'adjusted (provisional).':'retained (alternative).'),10);
+ }else para('Not applicable: no November 2026 family pension month included in the selected calculation.');
+ const fy=Object.entries(r.fy).map(([k,v])=>[k+'-'+String(+k+1).slice(-2),v]);
+ const stages=Object.entries(r.settlements).map(([k,v])=>[k==='11'?'11th BPS (to Oct 2022)':'12th BPS (Nov 2022 onward)',v]);
+ function aggregate(section,list){heading(section);const rows=[...list.map(([k,v])=>[k,v.months,...vals(v,moneyKeys)]),['Total',t.months,...vals(t,moneyKeys)]];const a=116,b=41,w=(T-a-b)/moneyKeys.length;table(section,['Period','Months',...moneyHead],rows,[a,b,...moneyKeys.map(()=>w)],{size:8.3,totalIndex:rows.length-1});}
+ if(r.rows.length){
+  newPage('Arrears by financial year and settlement');para('All amounts in INR. AFP = additional family pension. Relief includes settlement ex-gratia and separate DR relief. Month counts include partial rows where selected.',9);
+  aggregate('Financial-year-wise arrears',fy);aggregate('Settlement / revision-stage-wise arrears',stages);
+  newPage('Month-wise arrears');para('All amounts in INR. Partial months and split pension rates are marked; months after November 2026 are estimates.',9);
+  const monthRows=[...r.rows.map(x=>[reportMonth(x),x.type,factor(x.factor),...vals(x,moneyKeys)]),['Total','','',...vals(t,moneyKeys)]];
+  const a=94,b=72,c=46,w=(T-a-b-c)/moneyKeys.length;
+  table('Month-wise arrears',['Period','Rate type','Stage CF',...moneyHead],monthRows,[a,b,c,...moneyKeys.map(()=>w)],{size:8.0,totalIndex:monthRows.length-1,numericCols:[2,...moneyKeys.map((_,j)=>j+3)]});
+  newPage('Existing family pension - period-wise review');
+  para('Existing amounts as estimated or corrected. Matching payments grouped together. Partial or split months are shown separately. Group amounts are per month, not multiplied by the count.',9);
+  const pr=FP.periods(r.rows).map(p=>[p.start+(p.start===p.end?'':' to '+p.end)+(p.partial?' ('+p.days+'/'+p.daysInMonth+' days/split)':''),p.months.length,p.type,p.bp,p.abp,p.rateLabel,p.dr,p.ex,p.paid,p.corrected?'Actual correction included':'Estimated']);
+  table('Existing period review',['Period','Months','Rate type','BP','AFP','DR rate','DR','Relief','Monthly total','Basis'],pr,[139,44,79,65,65,76,72,65,79,98],{size:8.7,numericCols:[1,3,4,6,7,8]});
+  para('Total received across '+t.months+' included month(s): Rs. '+n2(t.paid),11,teal,true);
+  newPage('Month-wise settlement ex-gratia and separate DR relief');
+  const reliefKeys=['oldSettlementEx','oldLegacy','oldEx','newSettlementEx','newLegacy','newEx'];
+  const reliefRows=[...r.rows.map(x=>[reportMonth(x),...vals(x,reliefKeys),x.corrected?'Yes':'No']),['Total',...vals(t,reliefKeys),'']];
+  table('Ex-gratia and relief',['Period','Existing ex-gratia','Existing separate relief','Existing total relief','Scenario ex-gratia','Scenario separate relief','Scenario total relief','Actual correction'],reliefRows,[137,...reliefKeys.map(()=>97),63],{size:8.7,totalIndex:reliefRows.length-1,numericCols:[1,2,3,4,5,6]});
+ }
+ newPage('Calculation basis and input record');
+ twoCol([
+ ['Pension scheme','Standard full-time 1995-type commercial-bank family pension'],
+ ['Employee category / retirement status',category+' / '+(i.retired==='yes'?'Retired':'Died in service')],
+ ['Retirement / death', (i.retired==='yes'?i.retirement:'Not applicable')+' / '+i.death],
+ ['Family pension commencement / end',i.commence+' / '+(i.endDate||'Through selected report month')],
+ ['Commencement basis',i.commenceEstimated?'Day after death (estimated)':'Actual start date supplied'],
+ ['Settlement / historical DR / factor group',r.n+'th / '+r.g+'th / '+r.factorGroup+'th BPS'],
+ ['Multiplier basis',r.factorBasis==='scale'?'Historical pension / DR scale':'Settlement date'],
+ ['Ordinary input method',i.mode==='award'?'Sanctioned pension supplied':'Estimated from eligible last pay'],
+ ['Ordinary basic / AFP supplied',i.mode==='award'?blank(i.ordinaryBP)+' / '+blank(i.ordinaryABP):'Not applicable'],
+ ['Eligible last pay / allowance',i.mode==='pay'?blank(i.pay)+' / '+blank(i.allow):'Not applicable'],
+ ['Earlier basic / AFP supplied',blank(i.oldBP)+' / '+blank(i.oldABP)],
+ ['Enhanced last date / earlier BP / AFP',i.enhanced==='yes'?i.enhancedEnd+' / '+blank(i.enhPreBP)+' / '+blank(i.enhPreABP):'Not applicable'],
+ ['Enhanced from April 2021 BP / AFP',i.enhanced==='yes'?blank(i.enhPostBP)+' / '+blank(i.enhPostABP):'Not applicable'],
+ ['Latest actual DR / months reused',blank(i.latestDR)+' / '+r.latestDRMonths],
+ ['Ex-gratia supplied / automatic / used',blank(i.exgratia)+' / '+num(r.autoEx)+' / '+num(r.ex)],
+ ['Ex-gratia coverage / start',r.exCoverage==='psb'?'Eligible public-sector scheme assumed / '+r.exStart:'Not covered or unsure; actual only'],
+ ['Separate DR relief supplied / used',blank(i.legacy)+' / '+num(r.legacy)],
+ ['DR neutralisation / relief date',r.g>7?'Not applicable':r.neutralMode+' / '+(r.neutralMonth==='9999-12'?'Not implemented':r.neutralMonth)+' / '+(r.legacyStart==='9999-12'?'Not implemented':r.legacyStart)],
+ ['Part-month policy',r.partialMode==='prorate'?'Calendar-day estimate':'Exclude incomplete / split months'],
+ ['Minimum DR exceptions (existing / scenario)',r.minimumDRMonths+' / '+r.projectedMinDRMonths]
+ ]);
+ newPage('Disclaimer and selected method');
+ for(const msg of FP_DISCLAIMER)para('- '+msg,9.5,ink,false,'Disclaimer and notes');
+ heading('Selected method');para(methodNotice(i),9.5);
+ newPage('Calculation remarks and verification record');for(const msg of r.notes)para('- '+msg,9.5,ink,false,'Calculation remarks');
+ heading('Verification record');para(traceText(r),9);
+ para('Terms and Privacy Policy: https://family-pension.gyaangoshthi.com/ | Contact: gyaangoshthi.pension@gmail.com',9);
+ if(stream.length)pages.push(stream);
+ // Standard PDF 1.4 with ASCII content streams, embedded optional name image and exact byte offsets.
+ const obj=[null,'','', '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>','<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>'];
+ const ref=()=>{obj.push('');return obj.length-1;};
+ const stm=(s,extra='')=>'<< /Length '+s.length+' '+extra+' >>\nstream\n'+s+'\nendstream';
+ const imageRefs=images.map(im=>{const i=ref();obj[i]=stm(im.hex,'/Type /XObject /Subtype /Image /Width '+im.w+' /Height '+im.h+' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter [/ASCIIHexDecode /DCTDecode]');return i});
+ const pageRefs=[];
+ for(let i=0;i<pages.length;i++){
+  stream=pages[i];line(M,W-M,H-36);draw('PROVISIONAL ESTIMATE - NOT OFFICIAL PENSION SANCTION',M,H-30,8,true,'0.55 0.19 0.10');draw('Gyaan Goshthi | Ajay Jani for Benisson Softech | gyaangoshthi.pension@gmail.com',M,H-18,8,false,gray);draw('Page '+(i+1)+' of '+pages.length,W-110,H-24,8,false,gray);
+  const p=ref(),c=ref();pageRefs.push(p);obj[c]=stm(stream.join('\n'));
+  obj[p]='<< /Type /Page /Parent 2 0 R /MediaBox [0 0 '+W+' '+H+'] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> '+(imageRefs.length?'/XObject << '+imageRefs.map((v,j)=>'/Im'+j+' '+v+' 0 R').join(' ')+' >>':'')+' >> /Contents '+c+' 0 R >>';
+ }
+ obj[1]='<< /Type /Catalog /Pages 2 0 R >>';obj[2]='<< /Type /Pages /Count '+pageRefs.length+' /Kids ['+pageRefs.map(x=>x+' 0 R').join(' ')+'] >>';
+ let pdf='%PDF-1.4\n';const offsets=[0];for(let i=1;i<obj.length;i++){offsets[i]=pdf.length;pdf+=i+' 0 obj\n'+obj[i]+'\nendobj\n';}
+ const xref=pdf.length;pdf+='xref\n0 '+obj.length+'\n0000000000 65535 f \n'+offsets.slice(1).map(x=>String(x).padStart(10,'0')+' 00000 n \n').join('')+'trailer\n<< /Size '+obj.length+' /Root 1 0 R >>\nstartxref\n'+xref+'\n%%EOF\n';
+ return new Blob([pdf],{type:'application/pdf'});
+}
+let pdfURL=null,pdfBusy=false;
+function clearFamilyPdfLink(){
+ if(pdfURL){URL.revokeObjectURL(pdfURL);pdfURL=null;}
+ const link=$('pdfRetry');link.hidden=true;link.removeAttribute('href');$('pdfStatus').textContent='';
+}
+async function downloadFamilyPDF(){
+ if(pdfBusy||busy)return;pdfBusy=true;const r=active,gen=operationGeneration;
+ clearFamilyPdfLink();$('print').disabled=true;$('pdfStatus').textContent='Preparing PDF...';
+ try{
+  const verified=await verifyReport(r),blob=buildFamilyPDF(verified,lastInput);
+  if(active!==r||gen!==operationGeneration||$('results').hidden)throw Error('Inputs changed. Calculate again.');
+  pdfURL=URL.createObjectURL(blob);const link=$('pdfRetry');link.href=pdfURL;
+  link.download='GyaanGoshthi_Family_Pension_Report_'+(r.rows.at(-1)?.month||'no-months')+'.pdf';link.hidden=false;
+  $('pdfStatus').textContent='PDF ready. If it did not download, tap Save PDF again.';link.click();
+ }catch(error){clearFamilyPdfLink();$('pdfStatus').textContent='PDF could not be prepared. '+(error.message||'Reconnect and try again.');}
+ finally{pdfBusy=false;$('print').disabled=false;}
+}
+$('print').addEventListener('click',downloadFamilyPDF);
+$('pensionForm').addEventListener('input',clearFamilyPdfLink);
+$('pensionForm').addEventListener('submit',clearFamilyPdfLink);
+for(const id of ['reset','sample','apply','undo'])$(id).addEventListener('click',clearFamilyPdfLink);
+window.addEventListener('offline',clearFamilyPdfLink);
+window.addEventListener('pagehide',clearFamilyPdfLink);
+
+</script>
+</body></html>
